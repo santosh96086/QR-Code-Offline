@@ -1,0 +1,6 @@
+{
+  "name": "QR Code Offline",
+  "description": "Scan QR Codes and barcodes, create customizable QR codes and multi-field custom QR codes offline, verify links safely, and keep local scan history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
